@@ -1,1 +1,2 @@
 just_playback==1.0.0
+mutagen==1.48.1

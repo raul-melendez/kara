@@ -16,7 +16,6 @@ class LyricsLine:
 
 @dataclass
 class Track:
-    index: int
     path: Path
     title: str
     artists: list[str] | None
